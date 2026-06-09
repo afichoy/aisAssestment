@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>Kalkulator Zakat</title>
+</head>
+<body>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Kalkulator Zakat</a>
+            
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="#">Beranda</a>
+                <a class="nav-link" href="#about">Tentang Zakat</a>
+                <a class="nav-link" href="#calculator">Kalkulator</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="container text-center">
+
+            <h1>KALKULATOR ZAKAT</h1>
+            <p>Selamat Datang</p>
+
+            <p>
+                Membantu menghitung kewajiban zakat
+                secara mudah dan sederhana sesuai syariat Islam.
+            </p>
+
+            <a href="#calculator" class="btn btn-warning btn-lg">
+                Mulai Menghitung
+            </a>
+
+        </div>
+    </section>
+
+    <section id="about" class="about-section py-5">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2>Tentang Zakat</h2>
+                <p class="text-muted">
+                    Zakat merupakan salah satu rukun Islam yang wajib ditunaikan oleh setiap muslim yang telah memenuhi syarat.
+                </p>
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <h4>Pengertian</h4>
+                            <p>
+                                Zakat adalah sejumlah harta tertentu yang wajib dikeluarkan dan diberikan kepada golongan yang berhak menerimanya.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <h4>Tujuan</h4>
+                            <p>
+                                Membersihkan harta, meningkatkan kepedulian sosial, dan membantu sesama yang membutuhkan.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <div class="card-body text-center">
+                            <h4>Dalil</h4>
+                            <p>
+                                "Ambillah zakat dari sebagian harta mereka..."
+                                <br>
+                                (QS. At-Taubah: 103)
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="calculator" class="calculator-section py-5">
+        <div class="container">
+
+            <div class="text-center mb-4">
+                <h2>Kalkulator Zakat</h2>
+                <p>Pilih jenis zakat yang ingin dihitung</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+
+                    <form method="POST">
+
+                        <div class="mb-3">
+                            <label class="form-label">Jenis Zakat</label>
+
+                            <select class="form-select" id="zakatType">
+                                <option value="">Pilih Zakat</option>
+                                <option value="maal">Zakat Maal</option>
+                                <option value="emas">Zakat Emas</option>
+                                <option value="perak">Zakat Perak</option>
+                                <option value="fitrah">Zakat Fitrah</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label" id="inputLabel">
+                                Masukkan Nilai
+                            </label>
+
+                            <input
+                                type="number"
+                                class="form-control"
+                                id="amount"
+                                placeholder="Masukkan nilai">
+                        </div>
+
+                        <button
+                            type="button"
+                            class="btn btn-success w-100"
+                            id="calculateBtn">
+
+                            Hitung Zakat
+
+                        </button>
+
+                    </form>
+                    
+                    <div id="resultArea" class="alert alert-success mt-4 d-none"></div>
+                    
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+    <footer class="footer text-center py-4">
+        <p>
+            Kalkulator Zakat
+        </p>
+
+        <p>
+            Created by @Afi Khoiril Anam © 2026
+        </p>
+    </footer>
+    
+</body>
+</html>

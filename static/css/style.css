@@ -1,0 +1,65 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+    background-color: #1B4332;
+}
+
+.hero {
+    height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #1B4332,
+        #2D6A4F
+    );
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.about-section {
+    background-color: #f8f9fa;
+}
+
+.about-section h2 {
+    color: #1B4332;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.calculator-section {
+    background-color: white;
+}
+
+.calculator-section h2 {
+    color: #1B4332;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: #1B4332;
+    color: white;
+}
